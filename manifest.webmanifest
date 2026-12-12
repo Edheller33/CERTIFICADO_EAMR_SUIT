@@ -1,0 +1,40 @@
+{
+  "name": "EAMR Suite — Certificados, Contratos y Anexos",
+  "short_name": "EAMR Suite",
+  "description": "Certificado, Contrato, Anexo Técnico y Carta EAMR desde una sola fuente de datos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090c13",
+  "theme_color": "#090c13",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Datos",
+      "url": "./?tab=datos"
+    },
+    {
+      "name": "Canciones",
+      "url": "./?tab=canciones"
+    },
+    {
+      "name": "Certificado",
+      "url": "./?tab=certificado"
+    }
+  ]
+}
